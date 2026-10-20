@@ -55,15 +55,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DataBase/SQL Server/T-SQL/Inline TVF.md",
+                "file": "Italy/A1/A1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Inline TVF"
+              "title": "A1"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -265,12 +266,14 @@
   },
   "active": "9a771b8b9b8e3da5",
   "lastOpenFiles": [
+    "Italy/A0/A0.md",
+    "Italy/A1/A1.md",
     "DataBase/SQL Server/T-SQL/Inline TVF.md",
+    "Italy/A1",
     "copilot/copilot-conversations/SQL_Server_Inline_TVF_Guide@20261014_153547.md",
     "DataBase/SQL Server/SQL Server Tutorial.md",
     "Italy/A0/Who is Doing the Action Io, Tu, Lui, Lei, Noi, Loro.md",
     "Italy/A0/Conversazione.md",
-    "Italy/A0/A0.md",
     "Important tables and relations.svg",
     "Pasted image 20261011124302.png",
     "Italy/A0/Le Preposizioni حروف الجر.md",
