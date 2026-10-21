@@ -245,7 +245,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 759.3611450195312
+    "width": 759.3611450195312,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -264,7 +265,7 @@
       "note-reader:Note Reader": false
     }
   },
-  "active": "9a771b8b9b8e3da5",
+  "active": "e087f6f640ad1afc",
   "lastOpenFiles": [
     "Italy/A0/A0.md",
     "Italy/A1/A1.md",
