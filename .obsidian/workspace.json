@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Italy/A1/A1.md",
+                "file": "English/B1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "A1"
+              "title": "B1"
             }
           }
         ],
@@ -227,7 +227,7 @@
               "type": "copilot-chat-view",
               "state": {},
               "icon": "message-square",
-              "title": "Copilot (Quick Chat)"
+              "title": "Copilot Quick Chat"
             }
           },
           {
@@ -245,8 +245,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 759.3611450195312,
-    "collapsed": true
+    "width": 759.3611450195312
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -265,16 +264,19 @@
       "note-reader:Note Reader": false
     }
   },
-  "active": "e087f6f640ad1afc",
+  "active": "9a771b8b9b8e3da5",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/Generate_English_Sentences@20261123_140536.md",
     "Italy/A0/A0.md",
+    "English/B1.md",
     "Italy/A1/A1.md",
+    "English",
+    "DataBase/SQL Server/SQL Server Tutorial.md",
+    "Italy/A0/Conversazione.md",
     "DataBase/SQL Server/T-SQL/Inline TVF.md",
     "Italy/A1",
     "copilot/copilot-conversations/SQL_Server_Inline_TVF_Guide@20261014_153547.md",
-    "DataBase/SQL Server/SQL Server Tutorial.md",
     "Italy/A0/Who is Doing the Action Io, Tu, Lui, Lei, Noi, Loro.md",
-    "Italy/A0/Conversazione.md",
     "Important tables and relations.svg",
     "Pasted image 20261011124302.png",
     "Italy/A0/Le Preposizioni حروف الجر.md",

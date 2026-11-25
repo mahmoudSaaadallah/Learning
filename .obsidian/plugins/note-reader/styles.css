@@ -648,13 +648,47 @@ input.note-reader-progress-slider {
     gap: 8px;
 }
 
-.note-reader-voice-demo-button {
+.note-reader-voice-demo-btn {
     flex-shrink: 0;
 }
 
 .note-reader-voice-configure-button {
     flex-shrink: 0;
     min-width: 80px;
+}
+
+.note-reader-multilingual-notice {
+    display: block;
+    width: 100%;
+    flex: 0 0 100%;
+    box-sizing: border-box;
+    margin-top: var(--size-4-2);
+    padding: 12px 14px;
+    background: var(--background-primary-alt);
+   // border-radius: 8px;
+    border-left: 3px solid var(--text-accent);
+}
+
+.setting-control:has(.note-reader-multilingual-notice) {
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.note-reader-statistics {
+    display: block;
+    width: 100%;
+    flex: 0 0 100%;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.setting-control:has(.note-reader-statistics) {
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.setting-item:has(.note-reader-statistics) {
+    display: block;
 }
 
 /* Voice Selector Modal */
@@ -835,126 +869,105 @@ input.note-reader-progress-slider {
     border-bottom: 1px solid var(--background-modifier-border);
 }
 
-/* Theme Grid */
-.note-reader-theme-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 16px;
-    padding: 16px 20px;
-    overflow-y: auto;
+/* Inline Theme Rows */
+.note-reader-theme-row-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
 }
 
-/* Theme Card (Clickable) */
-.note-reader-theme-card {
+.note-reader-theme-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 10px 12px;
     border: 1px solid var(--background-modifier-border);
     border-radius: 8px;
-    padding: 12px;
     background: var(--background-primary);
+    color: var(--text-normal);
+    text-align: left;
+    cursor: pointer;
     transition:
         border-color 0.15s ease,
-        box-shadow 0.15s ease;
-    cursor: pointer;
+        box-shadow 0.15s ease,
+        background-color 0.15s ease;
 }
 
-.note-reader-theme-card:hover {
+.note-reader-theme-row:hover {
     border-color: var(--color-accent);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
-.note-reader-theme-card.selected {
-    border: 2px dashed var(--color-accent);
+.note-reader-theme-row.selected {
+    border-color: var(--color-accent);
     background: var(--background-primary-alt);
+    box-shadow: inset 0 0 0 1px var(--color-accent);
 }
 
-/* Card Header */
-.note-reader-theme-card-header {
+.note-reader-theme-row-preview {
+    flex-shrink: 0;
+    width: 220px;
+    padding: 6px;
+    border-radius: 6px;
+    background: var(--background-secondary);
+}
+
+.note-reader-theme-row-preview-placeholder {
     display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 8px;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    font-size: 13px;
+    color: var(--text-muted);
 }
 
-.note-reader-theme-card-name {
+.note-reader-theme-row-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.note-reader-theme-row-title-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.note-reader-theme-row-name {
     font-weight: 600;
     font-size: 14px;
-    color: var(--text-normal);
 }
 
-.note-reader-theme-card-badge {
+.note-reader-theme-row-badge {
     font-size: 10px;
     padding: 2px 6px;
-    border-radius: 4px;
+    border-radius: 999px;
     background: var(--background-modifier-border);
     color: var(--text-muted);
 }
 
-/* Card Description */
-.note-reader-theme-card-desc {
+.note-reader-theme-row-description {
     font-size: 12px;
     color: var(--text-muted);
-    margin: 0 0 8px 0;
 }
 
-/* Card Preview */
-.note-reader-theme-card-preview {
-    padding: 8px;
-    border-radius: 4px;
-    background: var(--background-secondary);
-    margin-bottom: 8px;
-    font-size: 13px;
-    line-height: 1.6;
-}
-
-/* Modal Footer */
-.note-reader-theme-preview-footer {
+.note-reader-theme-row-state {
+    flex-shrink: 0;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 12px 20px;
-    border-top: 1px solid var(--background-modifier-border);
-    background: var(--background-secondary);
+    justify-content: center;
+    width: 18px;
+    color: var(--color-accent);
+    font-size: 16px;
 }
 
-.note-reader-theme-preview-selection {
-    font-size: 13px;
-    color: var(--text-muted);
+.note-reader-theme-row-state-marker {
+    line-height: 1;
 }
 
-.note-reader-theme-preview-selection strong {
-    color: var(--text-normal);
-}
-
-.note-reader-theme-preview-buttons {
-    display: flex;
-    gap: 8px;
-}
-
-/* Custom Theme Modal */
-.note-reader-custom-theme-modal {
-    min-width: 500px;
-    max-height: 80vh;
-    overflow-y: auto;
-}
-
-.note-reader-custom-theme-modal h2 {
-    margin-top: 0;
-    margin-bottom: 16px;
-}
-
-.note-reader-custom-theme-modal h3 {
-    margin-top: 16px;
-    margin-bottom: 8px;
-    font-size: var(--font-ui-medium);
-    color: var(--text-normal);
-}
-
-/* Compact settings within custom theme modal */
-.modal .note-reader-custom-theme-modal .setting-item:not(.setting-item-heading) {
-    padding: 2px 0;
-    border-top: none;
-    border: none;
-    margin: 0;
-}
 
 .note-reader-custom-theme-preview {
     padding: 12px;
